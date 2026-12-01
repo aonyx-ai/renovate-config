@@ -6,6 +6,7 @@
   "reviewers": ["jdno"],
 
   "automerge": true,
+  "rebaseWhen": "conflicted",
   "dependencyDashboard": false,
   "semanticCommits": "disabled",
   "pre-commit": {
